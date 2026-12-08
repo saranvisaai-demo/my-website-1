@@ -1,0 +1,6 @@
+
+# Refer how the authentication screen is working for AI Dude and setup similar one
+i have noticed a website build in hostinger vps, when i open it says authentication required, website name: https://nod.aidudetamil.com/ , is it a best authentication? i want to understand and build a similar one for my website, how? just collect the details and give me in .md
+
+ask this question to claude code and try to build a similar one for saranvisa.cloud
+

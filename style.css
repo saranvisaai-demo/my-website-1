@@ -118,6 +118,85 @@ h1 {
   font-size: 0.92rem;
 }
 
+.weather-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.weather-card {
+  min-width: 0;
+  padding: 28px 24px;
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  background: var(--card-background);
+  box-shadow: var(--card-shadow);
+}
+
+.weather-updated {
+  flex: 0 0 auto;
+  color: var(--text-secondary);
+  font-size: 0.7rem;
+}
+
+.weather-now {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 22px 0 18px;
+}
+
+.weather-now-icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.weather-now-temp {
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.weather-now-label {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.weather-now.weather-error .weather-now-label {
+  color: var(--text-primary);
+}
+
+.weather-hourly,
+.weather-daily {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.weather-hourly li,
+.weather-daily li {
+  flex: 1 0 auto;
+  min-width: 56px;
+  padding: 10px 6px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.weather-hourly li strong,
+.weather-daily li strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
 .page-footer {
   margin-top: 52px;
   color: var(--text-secondary);
@@ -145,6 +224,15 @@ h1 {
   }
 
   .clock-card {
+    padding: 23px 22px;
+  }
+
+  .weather-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .weather-card {
     padding: 23px 22px;
   }
 

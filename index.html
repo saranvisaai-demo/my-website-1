@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Current local times in New York, India, Germany, and Australia.">
+  <meta name="description" content="Current local times in New York, India, Germany, and Australia, plus weather for Charlotte and Mooresville, NC.">
   <meta name="theme-color" content="#f4f7fb">
   <title>Saranvisa</title>
-  <link rel="stylesheet" href="style.css?v=1">
-  <script src="script.js?v=1" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="script.js?v=2" defer></script>
 </head>
 <body>
   <main class="page-shell">
@@ -52,6 +52,36 @@
         </div>
         <p class="clock-time" data-clock="australia">--:--:-- --</p>
         <p class="clock-date" data-date="australia">Loading date…</p>
+      </article>
+    </section>
+
+    <section class="weather-grid" aria-label="Current weather">
+      <article class="weather-card">
+        <div class="card-heading">
+          <h2>Charlotte, NC</h2>
+          <span class="weather-updated" data-weather-updated="charlotte">—</span>
+        </div>
+        <div class="weather-now" data-weather-now="charlotte">
+          <span class="weather-now-icon" data-weather-icon="charlotte">—</span>
+          <span class="weather-now-temp" data-weather-temp="charlotte">--°F</span>
+          <span class="weather-now-label" data-weather-condition="charlotte">Loading…</span>
+        </div>
+        <ol class="weather-hourly" data-weather-hourly="charlotte" aria-label="Upcoming hours"></ol>
+        <ol class="weather-daily" data-weather-daily="charlotte" aria-label="7-day forecast"></ol>
+      </article>
+
+      <article class="weather-card">
+        <div class="card-heading">
+          <h2>Mooresville, NC</h2>
+          <span class="weather-updated" data-weather-updated="mooresville">—</span>
+        </div>
+        <div class="weather-now" data-weather-now="mooresville">
+          <span class="weather-now-icon" data-weather-icon="mooresville">—</span>
+          <span class="weather-now-temp" data-weather-temp="mooresville">--°F</span>
+          <span class="weather-now-label" data-weather-condition="mooresville">Loading…</span>
+        </div>
+        <ol class="weather-hourly" data-weather-hourly="mooresville" aria-label="Upcoming hours"></ol>
+        <ol class="weather-daily" data-weather-daily="mooresville" aria-label="7-day forecast"></ol>
       </article>
     </section>
 
